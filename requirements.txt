@@ -1,8 +1,5 @@
-flask
-yolov5
-torch
-Pillow
-waitress
-opencv-python
-matplotlib
-numpy
+flask==3.1.*
+waitress==3.0.2
+yolov5==7.0.14
+setuptools<81
+opencv-python-headless

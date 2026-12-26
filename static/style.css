@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7fa;color:#1c2733;font:16px/1.7 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+main{max-width:960px;margin:0 auto;padding:40px 20px}
+h1{margin:0 0 8px;font-size:1.9rem;line-height:1.3}
+h2{margin:0 0 12px;font-size:1.1rem}
+.lead{margin:0 0 20px}
+.notice{margin:0 0 32px;padding:14px 16px;border:1px solid #e3c878;border-radius:8px;background:#fff8e3}
+.samples{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+.sample{padding:8px;border:1px solid #cbd5df;border-radius:8px;background:#fff;cursor:pointer;font:inherit;color:inherit}
+.sample img{display:block;border-radius:4px;object-fit:cover}
+.sample:hover{border-color:#1d5fa8}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+input[type=file]{font:inherit;max-width:100%}
+.primary{padding:10px 22px;border:0;border-radius:8px;background:#1d5fa8;color:#fff;font:inherit;cursor:pointer}
+button:disabled{opacity:.55;cursor:wait}
+:focus-visible{outline:3px solid #1d5fa8;outline-offset:2px}
+.hint,footer{color:#51606f;font-size:.9rem}
+#status{min-height:1.7em;margin:20px 0 12px}
+#status.error{color:#b42318}
+.images{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.images[hidden]{display:none}
+figure{margin:0}
+figcaption{margin-bottom:6px;font-weight:600}
+figure img{display:block;width:100%;height:auto;border:1px solid #cbd5df;border-radius:8px}
+footer{margin-top:40px}
+@media(max-width:600px){.images{grid-template-columns:1fr}h1{font-size:1.55rem}}
